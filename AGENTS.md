@@ -26,7 +26,7 @@ Nomu Chrome 扩展的官方文档站,VitePress 2.x;线上 `https://nomu.kanocife
 
 新增页面要在 `.vitepress/config.mts` 中对应 locale 的 `sidebar` 块登记,然后另语言复制一份。
 
-**安装渠道写在 `docs/guide/install.md`**(中英两份):Chrome Web Store 与紫鸟浏览器插件中心两条路径,紫鸟那节带插件详情页 URL 和「分配店铺」的步骤。紫鸟改 slug 时 URL 要跟着改,这也是落地页 `ZINIAO_PLUGIN_URL` 的真源,两边别各记一份。站内别再散写「拖 zip 加载」——没有对外发过 zip,写了就是给不出货的路。
+**安装渠道写在 `docs/guide/install.md`**(中英两份):紫鸟浏览器插件中心、Chrome Web Store 与 Edge 加载项三条路径,**首推紫鸟**(更新最快、可按店铺环境分配)。三节各自带商店/插件页 URL 和步骤,顺序与落地页「添加到浏览器」下拉一致(紫鸟 → Chrome → Edge)。紫鸟改 slug 时 URL 要跟着改,这也是落地页 `ZINIAO_PLUGIN_URL` 的真源;Edge 的 ID 同理,两边别各记一份。站内别再散写「拖 zip 加载」——没有对外发过 zip,写了就是给不出货的路。
 
 ## 发版
 

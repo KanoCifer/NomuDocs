@@ -39,7 +39,7 @@ paths:
   items:
     - number: '01'
       title: Install Nomu
-      body: One click from the Chrome Web Store, or assigned per store environment in the Purple Bird (紫鸟) browser.
+      body: 'Three routes — Purple Bird, Chrome, Edge. Purple Bird leads: fastest updates, and assign it per store environment.'
       link: /en/guide/install
     - number: '02'
       title: Quick start
